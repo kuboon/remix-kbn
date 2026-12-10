@@ -29,12 +29,12 @@
     "npm:@libsql/client@~0.17.4": "0.17.4",
     "npm:@modelcontextprotocol/server@2": "2.0.0",
     "npm:@remix-run/assert@1": "1.0.0",
-    "npm:@remix-run/component@^1.1.0": "1.3.0",
-    "npm:@remix-run/component@^1.2.0": "1.3.0",
-    "npm:@remix-run/component@^1.3.0": "1.3.0",
-    "npm:@remix-run/data-table@^1.1.0": "1.1.0",
-    "npm:@remix-run/fetch-router@1": "1.0.1",
-    "npm:@remix-run/fetch-router@^1.0.1": "1.0.1",
+    "npm:@remix-run/component@^1.1.0": "1.4.0",
+    "npm:@remix-run/component@^1.2.0": "1.4.0",
+    "npm:@remix-run/component@^1.4.0": "1.4.0",
+    "npm:@remix-run/data-table@^1.1.0": "1.2.0",
+    "npm:@remix-run/fetch-router@1": "1.1.0",
+    "npm:@remix-run/fetch-router@^1.1.0": "1.1.0",
     "npm:@types/d3-color@^3.1.3": "3.1.3",
     "npm:@types/d3-delaunay@^6.0.4": "6.0.4",
     "npm:@types/d3-ease@^3.0.2": "3.0.2",
@@ -266,23 +266,23 @@
     "@remix-run/assert@1.0.0": {
       "integrity": "sha512-ygVYpSz7uc7Wg72Ty0rN29J9Qtna30BVwwHF8K/M8WcSt28peoe8jRAAivUQe+7haSizemwUL3E7UxTCBycW9w=="
     },
-    "@remix-run/component@1.3.0": {
-      "integrity": "sha512-myId7o6wr5ZmoO1hrmwgTTO6j1tR6ubcekN9SvLpwk1x7dJkvrfSbkzBmYcyOiYoan4nm0Ft87yJ6OT0CvH3oQ==",
+    "@remix-run/component@1.4.0": {
+      "integrity": "sha512-zpE8fmZCn++76sew391ALTh7KHdAGjJBjnb8yzxAFF4w79iJu0U1C8UXhhxd6cJnTRg2gY768fjJ55E7dsec5Q==",
       "dependencies": [
         "@types/dom-navigation"
       ]
     },
-    "@remix-run/data-table@1.1.0": {
-      "integrity": "sha512-2/TvnVjKck+ykIi2NLHeD8Q0tGlOTYEeh3RHOmxqvxJPp9KPuGEoR+JjawiavGPFpm3g9AsJqvoDLXMPwUMnuw=="
+    "@remix-run/data-table@1.2.0": {
+      "integrity": "sha512-Ov3oyshbx6kWzavhOGSqkB6XN9WKs+ZwsIaNJWUGugyJwRTvclgvPlxWIWsGcYMNYRuhbKI7WR5VLVRDlC2V0Q=="
     },
-    "@remix-run/fetch-router@1.0.1": {
-      "integrity": "sha512-H/XUqYS0SqLy9Vs2l+7/wrWfA85wOfdpwtTnnmw/7RD7rgX8/8VaGN7Rua03MLjY5fAV70HtHwynWqGp4/LwtQ==",
+    "@remix-run/fetch-router@1.1.0": {
+      "integrity": "sha512-dUDVAFUz815tpRcX4qjQqw3ndBVb6DvNEDMbbg3DoZ5iursUbJZVSdgvkECjMtX8syBoCaz4qKQv8UedS0UQwg==",
       "dependencies": [
         "@remix-run/route-pattern"
       ]
     },
-    "@remix-run/route-pattern@1.0.0": {
-      "integrity": "sha512-EsI8J5AcDpnV76lGcpwPCqCN1Vj7X2eNPqgUr+RjInTsm4iTnrGzn0iIUxpUjQ5/Ba1cAd8CMMbsA2bjEjZiyQ=="
+    "@remix-run/route-pattern@1.1.0": {
+      "integrity": "sha512-SPGwWtSOzTPIerrgBSe2+PuyeCwLk2r+FxvDNhON0xI2RVV5lfyypPyLlOGyUKImmKZjeU4gXNJpfXQ+RFxWyA=="
     },
     "@sinclair/typebox@0.34.52": {
       "integrity": "sha512-XiMQh7qqVlxZzcVD+kkGMNGMzcTrDMLWI7S4x7z1MkCkbDPrekpZXEUK0eZqZFMuHQg2a2DZOcDIh9o5v3Gonw=="
@@ -453,8 +453,8 @@
   },
   "workspace": {
     "dependencies": [
-      "npm:@remix-run/component@^1.3.0",
-      "npm:@remix-run/fetch-router@^1.0.1"
+      "npm:@remix-run/component@^1.4.0",
+      "npm:@remix-run/fetch-router@^1.1.0"
     ],
     "members": {
       "packages/apple-ui": {
