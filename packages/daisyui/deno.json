@@ -1,0 +1,76 @@
+{
+  "name": "@remix-kbn/daisyui",
+  "version": "0.1.0",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/mod.ts",
+    "./components": "./src/components.ts",
+    "./tw": "./src/tw.ts",
+    "./base": "./src/base.ts",
+    "./themes": "./src/themes/mod.ts",
+    "./themes/abyss": "./src/themes/abyss.ts",
+    "./themes/acid": "./src/themes/acid.ts",
+    "./themes/aqua": "./src/themes/aqua.ts",
+    "./themes/autumn": "./src/themes/autumn.ts",
+    "./themes/black": "./src/themes/black.ts",
+    "./themes/bumblebee": "./src/themes/bumblebee.ts",
+    "./themes/business": "./src/themes/business.ts",
+    "./themes/caramellatte": "./src/themes/caramellatte.ts",
+    "./themes/cmyk": "./src/themes/cmyk.ts",
+    "./themes/coffee": "./src/themes/coffee.ts",
+    "./themes/corporate": "./src/themes/corporate.ts",
+    "./themes/cupcake": "./src/themes/cupcake.ts",
+    "./themes/cyberpunk": "./src/themes/cyberpunk.ts",
+    "./themes/dark": "./src/themes/dark.ts",
+    "./themes/dim": "./src/themes/dim.ts",
+    "./themes/dracula": "./src/themes/dracula.ts",
+    "./themes/emerald": "./src/themes/emerald.ts",
+    "./themes/fantasy": "./src/themes/fantasy.ts",
+    "./themes/forest": "./src/themes/forest.ts",
+    "./themes/garden": "./src/themes/garden.ts",
+    "./themes/halloween": "./src/themes/halloween.ts",
+    "./themes/lemonade": "./src/themes/lemonade.ts",
+    "./themes/light": "./src/themes/light.ts",
+    "./themes/lofi": "./src/themes/lofi.ts",
+    "./themes/luxury": "./src/themes/luxury.ts",
+    "./themes/night": "./src/themes/night.ts",
+    "./themes/nord": "./src/themes/nord.ts",
+    "./themes/pastel": "./src/themes/pastel.ts",
+    "./themes/retro": "./src/themes/retro.ts",
+    "./themes/silk": "./src/themes/silk.ts",
+    "./themes/sunset": "./src/themes/sunset.ts",
+    "./themes/synthwave": "./src/themes/synthwave.ts",
+    "./themes/valentine": "./src/themes/valentine.ts",
+    "./themes/winter": "./src/themes/winter.ts",
+    "./themes/wireframe": "./src/themes/wireframe.ts"
+  },
+  "imports": {
+    "@remix-run/component": "npm:@remix-run/component@^1.5.0",
+    "@std/assert": "jsr:@std/assert@^1",
+    "daisyui": "npm:daisyui@^5.7.16"
+  },
+  "tasks": {
+    "test": "deno test",
+    "check": "deno check src",
+    "gen-themes": "deno run -A scripts/gen-themes.ts && deno fmt src/themes"
+  },
+  "publish": {
+    "include": [
+      "src",
+      "README.md",
+      "LICENSE",
+      "deno.json"
+    ],
+    "exclude": [
+      "**/*.test.ts"
+    ]
+  },
+  "compilerOptions": {
+    "lib": [
+      "deno.ns",
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ]
+  }
+}
